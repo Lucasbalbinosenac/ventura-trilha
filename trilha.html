@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <link rel="stylesheet" href="https://use.typekit.net/tci8drg.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ventura - Trilha</title>
+  <link rel="stylesheet" href="trilha.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <nav class="navbar">
+      <div class="logo">
+        <a href="https://lucasbalbinosenac.github.io/ventura-home/">
+        <img src="./img/logo ventura.png" alt="ventura" class="logo-img">
+        </a>
+      </div>
+      <div class="dois-btns">
+        <button class="btn-acampamento" onclick="window.location.href='../tela-acampamento/acampamento.html'">Acampamento</button>
+        <button class="btn-login" onclick="window.location.href='../login/login.html'">Login</button>
+      </div>
+    </nav>
+
+    <div class="pesquisa-caixa">
+      <div class="pesquisa-caixa2">
+        <img src="./img/lupa.png" alt="lupa" class="lupa-icon">
+        <input type="text" placeholder="">
+        <span class="divisor"></span>
+        <select class="select-class">
+          <option value="" disabled selected hidden>UF</option>
+          <option>SP</option>
+          <option>RJ</option>
+          <option>MG</option>
+        </select>
+      </div>
+      <p class="explore-texto"> EXPLORE TRILHAS PRÓXIMAS</p>
+    </div>
+  </header>
+
+  <!-- CALENDARIO -->
+
+  <main class="content-telatotal">
+    <section class="info-section">
+      <div class="calendario-coluna">
+        <h2 class="section-titulo">CALENDÁRIO MENSAL DE TRILHAS</h2>
+        <div class="calendario-header">
+          <strong class="mes">FEVEREIRO</strong>
+        </div>
+        <div class="calendar-grid">
+          <span class="semana">Seg</span>
+          <span class="semana">Ter</span>
+          <span class="semana">Qua</span>
+          <span class="semana">Qui</span>
+          <span class="semana">Sex</span>
+          <span class="semana">Sab</span>
+          <span class="semana">Dom</span>
+
+          <div class="dia-verde" id="dia-um">1</div>
+          <div class="dia">2</div>
+          <div class="dia">3</div>
+          <div class="dia">4</div>
+          <div class="dia">5</div>
+          <div class="dia-verde" id="dia-seis">6</div>
+          <div class="dia-azul">7</div>
+          <div class="dia">8</div>
+          <div class="dia">9</div>
+          <div class="dia">10</div>
+          <div class="dia">11</div>
+          <div class="dia">12</div>
+          <div class="dia-azul">13</div>
+          <div class="dia-azul">14</div>
+          <div class="dia">15</div>
+          <div class="dia">16</div>
+          <div class="dia">17</div>
+          <div class="dia">18</div>
+          <div class="dia">19</div>
+          <div class="dia-azul">20</div>
+          <div class="dia-azul">21</div>
+          <div class="dia">22</div>
+          <div class="dia">23</div>
+          <div class="dia">24</div>
+          <div class="dia">25</div>
+          <div class="dia">26</div>
+          <div class="dia-azul">27</div>
+          <div class="dia-azul">28</div>
+          <div class="dia">29</div>
+          <div class="dia">30</div>
+        </div>
+
+        </div>
+
+        <div id="coluna-anuncio" class="coluna-anuncio">
+          <img src="./img/anuncio.png" alt="anuncio" class="anuncio-fundo-verde">
+          <img src="./img/trilha-mulheres.png" alt="anuncio-mulheres" class="anuncio-fundo-amarelo">
+        </div>
+
+      <!-- CARD INTERATIVO  -->
+
+      <div class="card-coluna" id="coluna-card">
+        <div class="trilha-card">
+          <div class="trilha-header">
+            <h3 class="trilha-titulo">FUNICULAR</h3>
+            <img src="./img/setas.png" alt="setas" class="seta-card">
+          </div>
+          <!------------ IMAGENS -------------->
+          <div class="img-galeria">
+            <div class="principal-img-placeholder">
+              <img src="./img/Image (2).jpeg" alt="trilha1">
+            </div>
+            <div class="lateral-imagens">
+              <div class="lateral-img">
+                <img src="./img/img2.jpeg" alt="trilha2">
+              </div>
+              <div class="lateral-img">
+                <img src="./img/Img3.jpeg" alt="trilha3">
+              </div>
+            </div>
+          </div>
+          <!------------------------------------>
+          <div class="trilha-info">
+            <p><strong>★ 5,0</strong> (200 avaliações) |
+              <span class="difficulty">🔴 Difícil</span> |
+              <strong>5,1km</strong>
+            </p>
+            <p class="description">A Trilha da Funicular fica na Serra do Mar, em Paranapiacaba (SP), e segue o antigo
+              sistema ferroviário usado no transporte de cargas. O caminho mistura natureza densa da Mata Atlântica com
+              ruínas históricas, trilhos e túneis antigos...</p>
+            <button class="btn-acao-verde">Agendar agora</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD INTERATIVO DIA 1 -->
+
+      <div class="card-coluna" id="coluna-card2">
+        <div class="trilha-card">
+          <div class="trilha-header">
+            <h3 class="trilha-titulo">CACHOEIRA DO ELEFANTE</h3>
+            <img src="./img/setas.png" alt="setas" class="seta-card">
+          </div>
+
+          <!------------ IMAGENS -------------->
+          <div class="img-galeria">
+            <div class="principal-img-placeholder">
+              <img src="./img/cachoeira-do-elefante.jpg" alt="cachoeira1">
+            </div>
+            <div class="lateral-imagens">
+              <div class="lateral-img">
+                <img src="./img/cachoeira-do-elefante2.jpg" alt="cachoeira2">
+              </div>
+              <div class="lateral-img">
+                <img src="./img/cachoeira-do-elefante3.jpg" alt="cachoeira3">
+              </div>
+            </div>
+          </div>
+          <!----------------------------------->
+
+          <div class="trilha-info">
+            <p><strong>★ 4,8</strong> (150 avaliações) |
+              <span class="difficulty">🟢 Moderada</span> |
+              <strong>3,2km</strong>
+            </p>
+
+            <p class="description">
+              A Cachoeira do Abraço é uma trilha de nível moderado,
+              com piscina natural e vegetação preservada.
+              Ideal para quem busca um percurso curto e refrescante.
+            </p>
+
+            <button class="btn-acao-verde">Agendar agora</button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="favoritos-section">
+      <h2 class="section-titulo2">FAVORITAS</h2>
+      <div class="favoritos-grid">
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/trilha do Ouro.jpg" alt="trilha-do-ouro" class="imagens-circulos">
+          </div>
+          <p>Trilha do Ouro</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/travessia petrópolis x teresópolis.jpg" alt="travessia-petropolis-teresopolis"
+              class="imagens-circulos">
+          </div>
+          <p>Travessia Petrópolis x Teresópolis</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/vale do pati.jpg" alt="vale-do-pati" class="imagens-circulos">
+          </div>
+          <p>Vale do Pati</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/monte roraima.jpg" alt="monte-roraima" class="imagens-circulos">
+          </div>
+          <p>Monte Roraima</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/cachoeira da fumaça.jpg" alt="trilha-de-fumaca" class="imagens-circulos">
+          </div>
+          <p>Cachoeira da Fumaça</p>
+        </div>
+        <div class="fav-item">
+          <div class="circulo-img">
+            <img src="./img/rio boi.jpg" alt="trilha-rioboi" class="imagens-circulos">
+          </div>
+          <p>Rio Boi</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!------------- ICONE AMARELO --------->
+
+  <div class="fluante-amarelo-circulo">
+    <span class="genero-simbolo">
+      <!-- IMG SIMBOLO FEMININO  -->
+      <img src="./img/icone genero.png" alt="genero-feminino" class="simbolo-feminino">
+      <!-- IMG SIMBOLO LOGO PARA VOLTAR -->
+      <img src="./img/icone-branco.png" alt="logo-ventura" class="icone-ventura-branco">
+    </span>
+  </div>
+
+  <div class="forma-genero" id="toggleTema">
+    <p id="textoGenero">#TRILHADELAS</p>
+  </div>
+
+  <!--------------- RODAPÉ --------------->
+
+  <footer class="main-rodape">
+    <div class="rodape-content">
+      <div class="rodape-logo">
+        <img src="./img/ventura.branco.png" alt="ventura-logo" class="logo-branco">
+      </div>
+      <div class="rodape-links">
+        <h4>Início</h4>
+        <p>Home</p>
+      </div>
+      <div class="rodape-links">
+        <h4>Sobre-nós</h4>
+        <p>Informações da empresa</p>
+      </div>
+      <div class="rodape-links">
+        <h4>Suporte</h4>
+        <p>FAQ</p>
+      </div>
+      <div class="rodape-contato">
+        <div class="social-icones">
+          <img src="./img/email-icone.png" alt="email-icone">
+          <img src="./img/instagram-icone.png" alt="instagram-icone">
+          <img src="./img/facebook-icone.png" alt="facebook-icone">
+        </div>
+        <button class="btn-rodape-contato">Contato</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="barra-inferior">
+    <p>© 2025 Ventura. Todos os direitos reservados</p>
+  </div>
+
+  <!------------------ JAVA DIA 6  ---------------->
+
+  <script>
+    const dia6 = document.getElementById('dia-seis');
+    const cardColuna = document.getElementById('coluna-card');
+    let travado = false; // Variável para saber se o card foi clicado
+
+    // 1. Ao clicar: trava ou destrava o card
+    dia6.addEventListener('click', () => {
+      travado = !travado; // Inverte o valor (true/false)
+      if (travado) {
+        cardColuna.classList.add('card-visivel');
+      } else {
+        cardColuna.classList.remove('card-visivel');
+      }
+    });
+
+    // 2. Ao passar o mouse: mostra se não estiver travado
+    dia6.addEventListener('mouseenter', () => {
+      cardColuna.classList.add('card-visivel');
+    });
+
+    // 3. Ao tirar o mouse: esconde apenas se não tiver clicado antes
+    dia6.addEventListener('mouseleave', () => {
+      if (!travado) {
+        cardColuna.classList.remove('card-visivel');
+      }
+    });
+
+    <!------------------ JAVA DIA 1 ---------------->
+
+    const dia1 = document.getElementById('dia-um');
+    const cardColuna2 = document.getElementById('coluna-card2');
+    let travadoDia1 = false;
+
+    // Clique
+    dia1.addEventListener('click', () => {
+      travadoDia1 = !travadoDia1;
+
+      if (travadoDia1) {
+        cardColuna2.classList.add('card-visivel');
+      } else {
+        cardColuna2.classList.remove('card-visivel');
+      }
+    });
+
+    // Hover
+    dia1.addEventListener('mouseenter', () => {
+      cardColuna2.classList.add('card-visivel');
+    });
+
+    // Sair do hover
+    dia1.addEventListener('mouseleave', () => {
+      if (!travadoDia1) {
+        cardColuna2.classList.remove('card-visivel');
+      }
+    });
+
+    const botaoTema = document.getElementById("toggleTema");
+    const texto = document.getElementById("textoGenero");
+
+    botaoTema.addEventListener("click", () => {
+      document.body.classList.toggle("tema-amarelo");
+
+      const modoAmarelo = document.body.classList.contains("tema-amarelo");
+
+      if (modoAmarelo) {
+        texto.textContent = "RETORNAR";
+      } else {
+        texto.textContent = "#TRILHADELAS";
+      }
+
+    });
+
+  </script>
+
+
+
+</body>
+
+</html>

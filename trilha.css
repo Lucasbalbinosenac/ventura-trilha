@@ -1,0 +1,809 @@
+/* --- CONFIGURAÇÕES GERAIS --- */
+:root {
+    --primary-green: #1AA483;
+    --dark-green: #018D72;
+    --accent-orange: #F3914B;
+    --botão-amarelo: #ffda5f;
+    --text-dark: #333;
+    --text-gray: #666;
+    --bg-light: #f8f8f8;
+}
+
+body {
+    margin: 0;
+    font-family: "nunito", sans-serif;
+    zoom: 0.75;
+}
+
+body.tema-amarelo {
+    --primary-green: #ffda5f;    /* onde era verde vira amarelo */
+    --dark-green: #f3d24c;
+    --accent-orange: #F3914B;    /* onde era amarelo vira verde */
+    --botão-amarelo: #1AA483;
+}
+
+/* --- HERO & HEADER --- */
+.hero {
+    height: 420px;
+    background: linear-gradient(#000000d6, #00000081), url('./img/trilha\ 1\ tela.jpeg');
+    background-size: cover;
+    background-position: center;
+    padding: 20px 8%;
+    color: white;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-img {
+    margin-top: -15px;
+    margin-left: -115px;
+    height: 30px;
+    cursor: pointer;
+}
+
+.dois-btns {
+    margin-right: -110px;
+}
+
+.btn-acampamento {
+    background: #1aa4841f;
+    border: 1px solid #1aa483;
+    color: white;
+    padding: 10px 30px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: "nunito", sans-serif;
+    font-weight: 550;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.btn-acampamento:hover {
+    background: #1aa48482;
+    transform: translateY(-2px);
+}
+
+.btn-login {
+    background: var(--accent-orange);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-left: 10px;
+    cursor: pointer;
+    font-family: "nunito", sans-serif;
+    font-weight: 550;
+    font-size: 18px;
+}
+
+.pesquisa-caixa {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 250px;
+}
+
+.pesquisa-caixa2 {
+    background: white;
+    padding: 5px 10px;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    /* mantém Lupa, Input, Linha e UF centralizados */
+    width: 450px;
+    height: 50px;
+    box-shadow: 0 4px 15px #00000033;
+}
+
+.pesquisa-caixa2 input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-weight: bold;
+    margin: 0 10px;
+    font-family: "nunito", sans-serif;
+    font-size: 24px;
+    font-weight: lighter;
+    color: #333;
+    text-transform: uppercase;
+    /* mantém em caixa alta */
+}
+
+.divisor {
+    width: 1.4px;    /* Largura da linha */
+    height: 40px;    /* altura da barra! */
+    background-color: #333;
+    margin: 0 10px;    /* Espaçamento entre o input e o select */
+    flex-shrink: 0;    /* Garante que ela não "esmague" */
+}
+
+.lupa-icon {
+    margin-left: 10px;
+    margin-top: 5px;
+    height: 25px;
+}
+
+.select-class {
+    border: none;
+    outline: none;
+    background: transparent;
+    appearance: none;
+    /* ESSE TIROU A BORDA, pois remove o estilo padrao do navegador, inclusive a setinha */
+    padding: 0 30px 0 5px;
+    /* Topo / Direita / Baixo / Esquerda */
+    position: relative;
+    line-height: 20px;
+    font-family: "nunito", sans-serif;
+    font-weight: lighter;
+    font-size: 24px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='%23333'%3E%3Cpath d='M12 16l-7-8h14l-7 8z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 8px center;
+    /* Posiciona a seta na direita */
+    cursor: pointer;
+}
+
+.explore-texto {
+    margin-top: 15px;
+    color: #ffffff;
+    text-decoration: underline;
+    font-family: "nunito", sans-serif;
+    font-weight: lighter;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* --- CONTEÚDO PRINCIPAL --- */
+.content-telatotal {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.info-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: start;
+}
+
+/* CALENDÁRIO */
+.calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 15px;
+    text-align: center;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px #33333350;
+    font-family: "nunito", sans-serif;
+    padding: 45px;
+    /* Adicionado padding interno */
+}
+
+.calendario-header {
+    background-color: var(--primary-green);
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.section-titulo {
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.mes {
+    color: white;
+    font-family: "nunito", sans-serif;
+    font-size: 20px;
+}
+
+.semana {
+    font-size: 20px;
+    font-weight: 900px;
+}
+
+.dia {
+    padding: 10px;
+    color: var(--text-gray);
+    font-size: 20px;
+    transition: all 0.3 ease;
+}
+
+.dia:hover{
+    background-color: #91919159;
+    border-radius: 10px;
+}
+
+.dia-verde {
+    background: var(--primary-green);
+    color: white;
+    padding: 10px;
+    border-radius: 4px;
+    font-size: 20px;
+    cursor: pointer;
+    /* Essencial para mostrar que dá para clicar */
+    transition: transform 0.2s ease;
+    animation: piscarVerde 1.2s ease-in-out infinite;
+}
+
+/* ------------------PISCAR------------------------- */
+
+@keyframes piscarVerde {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .45; transform: scale(1.06); }
+}
+
+/* ---------------------------------------------------- */
+
+.dia-verde:hover {
+    transform: scale(1.1);
+}
+
+.dia-azul {
+    color: #3498db;
+    padding: 10px;
+    font-weight: 500;
+    font-size: 20px;
+}
+
+.dia-azul:hover{
+    background-color: #91919159;
+    border-radius: 10px;
+}
+
+/* -------- CARD ANUNCIO ---------- */
+
+#coluna-anuncio,
+#coluna-card {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.coluna-anuncio{
+    max-width:500px;
+    border-radius:10px;
+    overflow:hidden;
+    align-self:start;
+    margin-top:70px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.12);
+    transition:transform .3s ease, box-shadow .3s ease;
+}
+
+.coluna-anuncio:hover{
+    transform:translateY(-5px);
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+.coluna-anuncio img{
+    width:100%;
+    height:auto;
+    display:block;
+}
+
+#coluna-anuncio .anuncio-fundo-verde{
+  display: block;
+}
+
+#coluna-anuncio .anuncio-fundo-amarelo{
+  display: none;
+}
+
+/* quando estiver no tema amarelo, inverte */
+body.tema-amarelo #coluna-anuncio .anuncio-fundo-verde{
+  display: none;
+}
+
+body.tema-amarelo #coluna-anuncio .anuncio-fundo-amarelo{
+  display: block;
+}
+
+/* --- CARD TRILHA INTERATIVO --- */
+
+/* Faz com que os cards ocupem o mesmo lugar na tela */
+#coluna-card,
+#coluna-card2 {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+.trilha-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* Mantém nome na esquerda e setas na direita */
+    margin-bottom: -30px;
+}
+
+.trilha-titulo {
+    font-size: 24px;
+    font-weight: 100px;
+    color: #333;
+    text-decoration: underline;
+    margin-top: auto;
+    cursor: pointer;
+}
+
+.seta-card {
+    position: relative;
+    top: -5px;
+    height: auto;
+    width: 20px;
+    cursor: pointer;
+    display: block;
+}
+
+.trilha-info {
+    padding-top: 20px;
+    font-family: "nunito", sans-serif;
+    margin-top: -30px;
+    margin-bottom: auto;
+}
+
+#coluna-card,
+#coluna-card2 {
+    grid-column: 2;
+    /* Lado direito */
+    grid-row: 1;
+    /* Mesma linha do calendário */
+}
+
+.card-coluna {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(25px);
+    transition: all 0.5s ease;
+}
+
+.card-coluna.card-visivel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(65px);
+}
+
+.trilha-card {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 5px #0000001a;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    min-height: 500px;
+}
+
+.img-galeria {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    /* A da esquerda é 2x maior que a coluna da direita */
+    gap: 5px;
+    margin: 20px 0;
+    height: 250px;
+    /* Trava a altura da galeria */
+    overflow: hidden;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.img-galeria img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    /* Faz a foto preencher o quadrado sem distorcer */
+    display: block;
+    justify-content: space-between;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.img-galeria img:hover {
+    transform: scale(1.03);
+}
+
+.principal-img-placeholder {
+    height: 100%;
+    overflow: hidden;
+}
+
+.principal-img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.lateral-imagens {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    gap: 5px;
+    height: 100%;
+}
+
+.lateral-img {
+    height: calc(50% - 5px);
+    /* Cada imagem ocupa 50% da altura menos o gap */
+    overflow: hidden;
+}
+
+.btn-acao-verde {
+    background: var(--primary-green);
+    color: white;
+    border: none;
+    width: 100%;
+    padding: 15px;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: "nunito", sans-serif;
+    font-weight: lighter;
+    font-size: 20px;
+    transition: all 0.3s ease;
+
+}
+
+.btn-acao-verde:hover {
+    transform: scale(1.02);
+}
+
+/* ------------- FAVORITAS ------------ */
+
+.favoritos-section {
+    font-family: "nunito", sans-serif
+}
+
+.section-titulo2 {
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    font-size: 24px;
+    color: var(--text-dark);
+}
+
+.favoritos-grid {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* CRIAR UMA QUEBRA PARA OS TEXTOS E DELIMITAR ESPAÇOS */
+.fav-item p {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+    font-size: 18px;
+    color: #333;
+    cursor: pointer;
+}
+
+.circulo-img {
+    width: 130px;
+    height: 130px;
+    background: #f0f0f0;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px #0000001a;
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.imagens-circulos {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* PRECISAM FICAR NA MESMA LINHA, PARA FUNCIONAR NA SEQUENCIA */
+.circulo-img:hover {
+    transform: translateY(-2px) rotate(-3deg) scale(1.05);
+}
+
+/* ------------- ICONE AMARELO --------- */
+
+.fluante-amarelo-circulo {
+    position: fixed;
+    bottom: 40px;
+    right: 40px;
+    background: var(--botão-amarelo);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* border: 1px solid white; */
+    z-index: 2;
+    /*FORMA FICA POR CIMA*/
+    pointer-events: none;
+}
+
+.forma-genero {
+    position: fixed;
+    bottom: 40px;
+    right: 45px;
+    background: var(--botão-amarelo);
+    width: 80px;
+    height: 80px;
+    border-radius: 35px;
+    /* border: 1px solid white; */
+    display: flex;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 1;
+    /*FORMA FICA POR BAIXO*/
+    transition: all 0.5s ease;
+    overflow: hidden;
+    /* tudo que ultrapassar os limites da forma é cortado (TIPO O TEXTO) */
+}
+
+.forma-genero:hover {
+    width: 240px;
+    height: 80px;
+    opacity: 100%;
+}
+
+.forma-genero p {
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    font-size: 20px;
+    position: relative;
+    right: 30px;
+    top: 7px;
+    color: var(--bg-light);
+}
+
+.genero-simbolo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.simbolo-feminino {
+    position: absolute;
+    height: auto;
+    width: 80px;
+    transform: rotate(135deg);
+}
+
+.icone-ventura-branco {
+    display: none;
+    position: absolute;
+    height: auto;
+    width: 60px;
+}
+
+body.tema-amarelo .simbolo-feminino {
+    display: none;
+
+}
+
+body.tema-amarelo .icone-ventura-branco {
+    display: block;
+}
+
+/* --------------- RODAPÉ --------------- */
+
+.main-rodape {
+    background: var(--primary-green);
+    color: white;
+    padding: 60px 8%;
+    margin-top: 80px;
+}
+
+.logo-branco {
+    height: auto;
+    width: 300px;
+    margin-top: 45px;
+    cursor: pointer;
+}
+
+.rodape-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.rodape-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.rodape-links h4 {
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    color: var(--text-dark);
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.rodape-links p {
+    font-family: "nunito", sans-serif;
+    font-weight: lighter;
+    color: var(--text-dark);
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.rodape-contato {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 20px;
+    margin-top: 35px;
+}
+
+
+.btn-rodape-contato {
+    background: var(--accent-orange);
+    color: white;
+    border: none;
+    padding: 10px 50px;
+    border-radius: 10px;
+    margin: 0;
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.social-icones {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 25px;
+    /* Espaço entre os ícones e o botão de Contato */
+    width: 100%;
+    /* Garante que ocupem a largura total do bloco */
+}
+
+.social-icones img {
+    width: 35px;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.barra-inferior {
+    background: var(--dark-green);
+    padding: 5px 0;
+    text-align: center;
+    width: 100%;
+}
+
+.barra-inferior p {
+    /* O TEXTO TEM MARGEM PADRAO QUE INTERFERE */
+    margin: 0;
+    font-family: "nunito", sans-serif;
+    font-weight: bolder;
+    color: var(--text-dark);
+    font-size: 12px;
+}
+
+/* --- RESPONSIVIDADE (Celulares e Tablets) --- */
+
+@media (max-width: 1024px) {
+    .hero {
+        padding: 20px 5%;
+        height: auto;
+        min-height: 350px;
+    }
+
+    .info-section {
+        grid-template-columns: 1fr; /* Calendário e Cards ficam um sobre o outro */
+        gap: 40px;
+    }
+
+    #coluna-anuncio, #coluna-card, #coluna-card2 {
+        grid-column: 1; /* Move os cards da direita para a coluna central */
+        grid-row: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        zoom: 1; /* remove o zoom em telas pequenas para evitar bugs de escala */
+    }
+
+    /* 1. Navbar e Hero */
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .logo-img {
+        margin: 0;
+    }
+
+    .dois-btns {
+        margin: 0;
+        display: flex;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pesquisa-caixa {
+        margin-top: 150px;
+    }
+
+    .pesquisa-caixa2 {
+        width: 90%; /* Barra de pesquisa ocupa quase toda a largura */
+    }
+
+    /* 2. Calendário */
+    .calendar-grid {
+        padding: 15px;
+        gap: 5px;
+    }
+
+    .dia, .dia-verde, .dia-azul, .semana {
+        font-size: 14px; /* Diminui os números para caberem 7 colunas no celular */
+        padding: 5px;
+    }
+
+    /* 3. Galeria de Imagens do Card */
+    .img-galeria {
+        grid-template-columns: 1fr; /* Fotos empilhadas ou apenas a principal */
+        height: auto;
+    }
+
+    .lateral-imagens {
+        display: none; /* Esconde fotos laterais menores para focar na principal no mobile */
+    }
+
+    /* 4. Favoritas (Scroll Horizontal) */
+    .favoritos-grid {
+        overflow-x: auto; /* Permite deslizar os círculos para o lado */
+        justify-content: flex-start;
+        gap: 20px;
+        padding-bottom: 15px;
+    }
+
+    .fav-item {
+        flex-shrink: 0; /* Impede que os círculos amassem */
+    }
+
+    /* 5. Rodapé */
+    .rodape-content {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .rodape-contato {
+        align-items: center;
+    }
+
+    .logo-branco {
+        width: 200px;
+    }
+
+    /* 6. Botão Flutuante */
+    .fluante-amarelo-circulo, .forma-genero {
+        width: 60px;
+        height: 60px;
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .simbolo-feminino { width: 60px; }
+}
+
